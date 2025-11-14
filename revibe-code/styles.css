@@ -1,0 +1,24 @@
+.nav{
+    background: linear-gradient(90deg, #DDE8C8, #AFCB7A, #5D8A2C);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    position: relative;
+    top:5rem;
+}
+.res{
+    position: relative;
+    top:-1rem;
+}
+.login{
+    background-color: blue;
+}
+.border{
+    box-shadow: 0 0  1rem rgb(255, 255, 255);
+    border-radius: 0.5rem;
+}
+h1{
+    margin-bottom: 1rem;
+}
